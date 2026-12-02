@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Authentication & Privilege Escalation Engine (v2.0)
+Kali Linux Control Center - Authentication & Privilege Escalation Engine (v4.0)
 Provides a retro terminal-styled password modal and in-memory session cache.
 """
 

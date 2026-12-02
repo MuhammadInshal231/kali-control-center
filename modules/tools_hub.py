@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Pentest Tools Hub & Payload Server Module (v2.0)
+Kali Linux Control Center - Pentest Tools Hub & Payload Server Module (v4.0)
 Top 10 Kali Essentials, rockyou.txt Wordlist Unpacker,
 1-Click Python HTTP Payload Server, and package manager.
 """

@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - System Services Manager Module (v2.0)
+Kali Linux Control Center - System Services Manager Module (v4.0)
 Start, stop, restart, enable, and disable essential Kali Linux daemons
 (SSH, Apache2, MariaDB, PostgreSQL, Bluetooth, Tor, Docker, NetworkManager) with StyledTableWidget.
 """

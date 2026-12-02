@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Dashboard Module (v2.0)
+Kali Linux Control Center - Dashboard Module (v4.0)
 System vitals, Network OpSec (Local/Public IP & VPN Status),
 CPU Power Governor Switcher, quick shortcuts, and power management.
 """
@@ -92,7 +92,7 @@ class DashboardTab(QWidget):
         banner_layout.addWidget(dragon_art)
 
         info_box = QVBoxLayout()
-        title = QLabel("Kali Linux Control Center v2.0")
+        title = QLabel("Kali Linux Control Center v4.0")
         title.setFont(QFont("Cantarell, sans-serif", 17, QFont.Weight.Bold))
         title.setStyleSheet("color: #00ff88; font-weight: 800;")
         

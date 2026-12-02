@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Startup Applications Manager (v2.0)
+Kali Linux Control Center - Startup Applications Manager (v4.0)
 Inspects, enables, disables, adds, and removes login autostart applications with StyledTableWidget.
 """
 

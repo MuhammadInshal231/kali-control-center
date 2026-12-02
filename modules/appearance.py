@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Appearance & OpSec Profiles Module (v2.0)
+Kali Linux Control Center - Appearance & OpSec Profiles Module (v4.0)
 Desktop & Lockscreen Wallpapers, GTK/Icons/Cursors, and OpSec Profiles
 (Hacking Mode, Clean, OLED Black, Screen-Share Safe Mode, and Kali Default).
 """

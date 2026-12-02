@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Hardware Sensors, Audio & Bluetooth Module (v2.0)
+Kali Linux Control Center - Hardware Sensors, Audio & Bluetooth Module (v4.0)
 Live CPU/GPU/NVMe temperatures, fan tachometer, battery health,
 PipeWire volume sliders, and Bluetooth device manager.
 """

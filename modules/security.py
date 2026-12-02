@@ -1,5 +1,5 @@
 """
-Kali Linux Control Center - Security, Firewall, Ports & Logs Module (v2.0)
+Kali Linux Control Center - Security, Firewall, Ports & Logs Module (v4.0)
 UFW Firewall toggles, listening sockets/open ports inspector (ss -tuln),
 and multi-channel live system/auth/kernel log streamer with StyledTableWidget.
 """
