@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=3.0
+Name=Kali Control Center
+GenericName=System Settings
+Comment=Unified Windows 11-Style Control Center for Kali Linux
+Exec=/home/znshal/Documents/kalitools/kali-control-center/run.sh
+Icon=/home/znshal/Documents/kalitools/kali-control-center/assets/icon.png
+Terminal=false
+Type=Application
+Categories=Settings;System;DesktopSettings;X-XFCE-SettingsDialog;
+Keywords=settings;control;panel;network;display;services;time;date;opsec;
+StartupNotify=true
+NoDisplay=false

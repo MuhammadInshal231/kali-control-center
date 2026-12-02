@@ -1,0 +1,20 @@
+{
+  "Hacking Mode": {
+    "gtk": "Kali-Green-Dark",
+    "icons": "Flat-Remix-Green-Dark",
+    "cursor": "default",
+    "wallpaper": "/usr/share/backgrounds/kali-16x9/kali-hack.jpg"
+  },
+  "Clean Mode": {
+    "gtk": "Kali-Dark",
+    "icons": "Flat-Remix-Blue-Dark",
+    "cursor": "default",
+    "wallpaper": "/usr/share/backgrounds/kali-16x9/kali-cubes.jpg"
+  },
+  "OLED Pure Black": {
+    "gtk": "Kali-Dark",
+    "icons": "Flat-Remix-Slate-Dark",
+    "cursor": "default",
+    "wallpaper": "/usr/share/backgrounds/kali-16x9/kali-tiles.jpg"
+  }
+}
